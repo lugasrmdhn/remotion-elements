@@ -12,6 +12,12 @@ Installing an Element copies its source code into the project. The user owns tha
 
 If no Remotion project exists yet, load Create a new Remotion video (`remotion-create` skill) first.
 
+## House adaptation — how lugas works
+
+- An Element install copies third-party source into the project and installs packages: only install Elements lugas named, or from a library already used in the project. `--overwrite` on an existing element file needs lugas's explicit OK.
+- After installing, prove it renders: render a still of the composition with the Element in place and look at it before building further.
+- Work under ~/workspace; one render at a time on this VM.
+
 ## Element libraries
 
 Any website can be an Element library, and all Element libraries are peers.
